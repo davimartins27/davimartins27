@@ -1,26 +1,41 @@
-<h1 align="center">Davi Martins de Almeida</h1>
+![Davi Martins Banner](./assets/banner.svg)
 
-  👋 Sou Davi Martins, 18 anos, estudante de Engenharia de Software na PUC Minas.<br>
-  💻 Curto trabalhar com código e aprender coisas novas no mundo da tecnologia.
+<div align="right">
+  <a href="./README.md">Português</a> · <strong>English</strong>
+</div>
+
+<br>
+
+**Software Engineering** student at **PUC Minas**, focused on **back-end** development with Java and Spring Boot.
+
+I enjoy building the foundation that makes applications actually work: data modeling, well-structured business logic, and clean APIs. Most of what lives here started from academic challenges and hands-on studies to solidify architecture and testing fundamentals.
+
+**Currently:** evolving projects with Java, Spring Boot, and relational databases, alongside studies in UML modeling and cloud computing.
 
 ---
 
-### 🧠 Linguagens e Tecnologias
-<div align="center">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
-</div>
+### Technologies & Tools
+
+| Category | Stack |
+| :--- | :--- |
+| **Languages** | Java / SQL / C / C++ / JavaScript |
+| **Back-end** | Spring Boot / REST APIs |
+| **Databases** | MySQL |
+| **Testing** | JUnit 5 |
+| **Front-end** | HTML5 / CSS3 |
+| **Version Control & Modeling** | Git / GitHub / UML |
 
 ---
 
-### 📊 Estatísticas GitHub
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=davimartins27&show_icons=true&theme=tokyonight&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davimartins27&layout=compact&theme=tokyonight" />
-</div>
+### Featured Projects
 
+* **[SistemaHospitalar](https://github.com/davimartins27/SistemaHospitalar)** — Hospital management system built in Java focusing on code structure and Software Engineering best practices.
+* **[api-rest-aeroportos](https://github.com/davimartins27/api-rest-aeroportos)** — REST API built with Spring Boot for airport lookup and management, featuring unit tests with JUnit 5.
+* **[api-produtos-Springboot](https://github.com/davimartins27/api-produtos-Springboot)** — Back-end API in Java and Spring Boot for product registration and management.
+
+---
+
+### Contact
+
+* **Email:** davimartins0227@gmail.com
+* **Instagram:** [@_davimartins27](https://instagram.com/_davimartins27)
