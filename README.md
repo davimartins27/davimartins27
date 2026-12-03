@@ -1,41 +1,41 @@
-![Davi Martins Banner](./assets/banner.svg)
+![Banner Davi Martins](./assets/banner.svg)
 
 <div align="right">
-  <a href="./README.md">Português</a> · <strong>English</strong>
+  <strong>Português</strong> · <a href="./README.en.md">English</a>
 </div>
 
 <br>
 
-**Software Engineering** student at **PUC Minas**, focused on **back-end** development with Java and Spring Boot.
+Estudante de **Engenharia de Software na PUC Minas**, focado em desenvolvimento **back-end** com Java e Spring Boot.
 
-I enjoy building the foundation that makes applications actually work: data modeling, well-structured business logic, and clean APIs. Most of what lives here started from academic challenges and hands-on studies to solidify architecture and testing fundamentals.
+Gosto de construir a base que faz as aplicações funcionarem de verdade: modelagem de dados, regras de negócio bem estruturadas e APIs limpas. A maioria dos projetos por aqui nasceu de desafios acadêmicos e estudos práticos para consolidar fundamentos de arquitetura e testes.
 
-**Currently:** evolving projects with Java, Spring Boot, and relational databases, alongside studies in UML modeling and cloud computing.
+**Atualmente:** evoluindo projetos com Java, Spring Boot e bancos de dados relacionais, além de estudos em modelagem UML e computação em nuvem.
 
 ---
 
-### Technologies & Tools
+### Tecnologias e Ferramentas
 
-| Category | Stack |
+| Categoria | Stack |
 | :--- | :--- |
-| **Languages** | Java / SQL / C / C++ / JavaScript |
+| **Linguagens** | Java / SQL / C / C++ / JavaScript |
 | **Back-end** | Spring Boot / REST APIs |
-| **Databases** | MySQL |
-| **Testing** | JUnit 5 |
+| **Banco de Dados** | MySQL |
+| **Testes** | JUnit 5 |
 | **Front-end** | HTML5 / CSS3 |
-| **Version Control & Modeling** | Git / GitHub / UML |
+| **Versionamento & Modelagem** | Git / GitHub / UML |
 
 ---
 
-### Featured Projects
+### Projetos em Destaque
 
-* **[SistemaHospitalar](https://github.com/davimartins27/SistemaHospitalar)** — Hospital management system built in Java focusing on code structure and Software Engineering best practices.
-* **[api-rest-aeroportos](https://github.com/davimartins27/api-rest-aeroportos)** — REST API built with Spring Boot for airport lookup and management, featuring unit tests with JUnit 5.
-* **[api-produtos-Springboot](https://github.com/davimartins27/api-produtos-Springboot)** — Back-end API in Java and Spring Boot for product registration and management.
+* **[SistemaHospitalar](https://github.com/davimartins27/SistemaHospitalar)** — Sistema de gestão hospitalar desenvolvido em Java com foco em estruturação de código e boas práticas de Engenharia de Software.
+* **[api-rest-aeroportos](https://github.com/davimartins27/api-rest-aeroportos)** — API REST em Spring Boot para consulta e gerenciamento de aeroportos, com testes unitários em JUnit 5.
+* **[api-produtos-Springboot](https://github.com/davimartins27/api-produtos-Springboot)** — API back-end em Java e Spring Boot para cadastro e controle de produtos.
 
 ---
 
-### Contact
+### Contato
 
 * **Email:** davimartins0227@gmail.com
 * **Instagram:** [@_davimartins27](https://instagram.com/_davimartins27)
