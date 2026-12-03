@@ -1,21 +1,9 @@
-```svg
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none">
   <rect width="900" height="220" rx="8" fill="#0D1117" />
-  
-  
   <text x="50" y="95" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="56" font-weight="900" letter-spacing="2">DAVI</text>
   <rect x="200" y="88" width="90" height="4" rx="2" fill="#8B5CF6" />
-  
-  
   <text x="50" y="152" fill="none" stroke="#8B949E" stroke-width="1.5" font-family="Segoe UI, Ubuntu, sans-serif" font-size="56" font-weight="800" letter-spacing="2">MARTINS</text>
-  
-  
   <line x1="50" y1="175" x2="850" y2="175" stroke="#21262D" stroke-width="1" />
-  
-  
   <polygon points="55,193 60,198 55,203 50,198" fill="#8B5CF6" />
-  <text x="72" y="202" fill="#8B949E" font-family="Consolas, monospace" font-size="14">
-    Engenharia de Software · PUC Minas  /  Back-end · Java &amp; Spring Boot
-  </text>
+  <text x="72" y="202" fill="#8B949E" font-family="Consolas, monospace" font-size="14">Engenharia de Software - PUC Minas  /  Back-end - Java / Spring Boot</text>
 </svg>
-```
